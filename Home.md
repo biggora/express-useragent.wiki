@@ -2,7 +2,7 @@
 
 This wiki is intentionally minimal. The maintained documentation lives in the repository README and package metadata.
 
-> Reviewed 2026-12-10 against express-useragent 2.2.4, published 2026-12-10.
+> Reviewed 2026-12-13 against express-useragent 2.2.6 in the repository. The npm registry currently serves 2.2.4; 2.2.6 is not yet published.
 
 ## Start Here
 
