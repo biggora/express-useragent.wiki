@@ -2,7 +2,7 @@
 
 This wiki is intentionally minimal. The maintained documentation lives in the repository README and package metadata.
 
-> Reviewed 2026-12-16 against express-useragent 2.4.0 in the repository and npm.
+> Reviewed 2026-12-21 against express-useragent 2.4.1 in the repository and npm.
 
 ## Start Here
 
