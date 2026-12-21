@@ -15,7 +15,7 @@ This wiki is intentionally minimal. The maintained documentation lives in the re
 - Installation: see the README `Install` section.
 - Middleware usage: see the README `Express Middleware` section.
 - Import migration notes: see the README `Migrating from v1.x to v2.x` section.
-- Parser API: see the README `API Highlights` section.
+- Parser API: see the README `API Reference` section.
 
 See the focused wiki pages for [installation](Installation), the [API reference](API-Reference), [FAQ](FAQ), and the [changelog summary](Changelog).
 

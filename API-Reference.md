@@ -11,4 +11,4 @@ The public API includes:
 
 Bot-detection options are `bots` (`Array<string | RegExp>`), `replaceDefaultBots` (`boolean`, default `false`), and `ignoreBots` (`string[]`). The shared default configuration is process-wide; configure it once at startup or create a dedicated `UserAgent` instance.
 
-The README contains the current import forms, migration notes, browser bundles, and agent fields: [API Highlights](https://github.com/biggora/express-useragent#api-highlights).
+The README contains the current import forms, migration notes, browser bundles, and agent fields: [API Reference](https://github.com/biggora/express-useragent#api-reference).
