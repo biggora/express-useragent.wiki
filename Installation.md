@@ -1,5 +1,7 @@
 # Installation
 
+> Reviewed 2026-12-24 against express-useragent 2.4.1.
+
 Install the published package:
 
 ```bash

@@ -1,5 +1,7 @@
 # FAQ
 
+> Reviewed 2026-12-24 against express-useragent 2.4.1.
+
 ## Which Node.js versions are supported?
 
 Node.js 18 or newer.
